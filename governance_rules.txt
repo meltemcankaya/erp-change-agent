@@ -1,0 +1,16 @@
+KURUMSAL ERP VE YAPAY ZEKA YÖNETİŞİM POLİTİKASI
+
+1) PMP VE PROJE YÖNETİMİ KURALLARI
+1. Her ERP veya yapay zekâ projesi için bütçe, harcama tahmini ve finansman onayı uygulamaya geçmeden önce belgelenmeli; bütçe aşımı yetkili yönetici onayı olmadan yapılamaz.
+2. Proje kapsamı, hedefleri, teslimatları ve değişiklik talepleri yazılı olarak tanımlanmalı; kapsam değişiklikleri etki analizi ve resmi onay sonrasında uygulanmalıdır.
+3. Geliştirme ve kabul testleri üretim ortamından ayrılmış test ortamlarında yürütülmeli; üretime geçiş öncesinde test sonuçları ve iş birimi kabulü kaydedilmelidir.
+
+2) ISO 27001 BİLGİ GÜVENLİĞİ KURALLARI
+4. Hassas ve kişisel veriler aktarım sırasında güncel, onaylı şifreleme yöntemleriyle; depolama sırasında ise kurumun anahtar yönetimi standartlarına uygun biçimde şifrelenmelidir.
+5. Dış API erişimi yalnızca iş gerekçesi, güvenlik değerlendirmesi ve yetkili onayıyla açılmalı; bağlantılar güvenli protokoller kullanmalı, sırlar güvenli kasalarda saklanmalı ve erişimler izlenmelidir.
+6. ERP ve yapay zekâ sistemlerine erişim, görev temelli en az ayrıcalık ilkesine göre yetkilendirilmeli; kimlikler benzersiz olmalı, ayrıcalıklı erişimler düzenli gözden geçirilmeli ve faaliyetler kayıt altına alınmalıdır.
+
+3) ISO 42001 YAPAY ZEKA YÖNETİŞİM KURALLARI
+7. Yapay zekâ çıktısı kişileri, mali işlemleri veya önemli iş kararlarını etkiliyorsa, yetkili bir insan çıktıyı inceleyip onaylamadan bu çıktı nihai karar ya da işlem olarak uygulanamaz.
+8. Her yapay zekâ kullanımında amaç, kullanılan veri türleri, modelin bilinen sınırları ve kararları etkileyen temel etkenler ilgili kullanıcılara anlaşılır biçimde açıklanmalı ve belgelenmelidir.
+9. Eğitim ve kullanım verileri ile model çıktıları düzenli olarak yanlılık ve adalet açısından değerlendirilmelidir; tespit edilen önemli yanlılıklar giderilmeden model ilgili kullanım amacıyla devreye alınmamalı veya kullanılmaya devam edilmemelidir.
